@@ -1,0 +1,53 @@
+<div align="center">
+
+# Hi, I'm Hussam Orabi 👋
+
+**Full Stack Developer · AI Automation Engineer · Systems Administrator**
+
+Turning operational bottlenecks into working web applications, native desktop utilities, and multimodal AI automation pipelines.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-USERNAME.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://USERNAME.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-hussam.ar.sy%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussam.ar.sy@gmail.com)
+
+</div>
+
+---
+
+### What I Build
+
+- **Full-Stack Business Systems** — React 19, TypeScript, Node.js, Express 5, Django, SQLite/MySQL, styled Excel reporting, and LAN QR mobile onboarding.
+- **Generative-AI Automation** — End-to-end multimodal pipelines on **n8n**, **Google Gemini API**, **Veo 3.1**, **ElevenLabs**, **Chrome CDP**, and **FFmpeg**.
+- **Native Desktop Utilities** — Self-contained **C# / WPF (.NET 9)** and **Python CustomTkinter** applications packaged for zero-install Windows deployment.
+- **Data & Infrastructure** — Server & network administration, Active Directory, backup policies, reporting, and GitHub Actions CI.
+
+### Featured Repositories
+
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [**production-tracker-dashboard**](https://github.com/USERNAME/production-tracker-dashboard) | React 19 · TypeScript · Tailwind 4 · SheetJS | Config-driven production pipeline tracker with executive KPI rings, Tasks Hub & dual local persistence |
+| [**unified-admin-portal**](https://github.com/USERNAME/unified-admin-portal) | Node.js 22 · Express 5 · `node:sqlite` · ExcelJS | Self-hosted attendance, daily achievements & 8 template-faithful Excel admin forms with LAN QR access |
+| [**executive-scheduler**](https://github.com/USERNAME/executive-scheduler) | Node.js 22 · Express 5 · `node:sqlite` | Multi-view executive appointment scheduler with real-time conflict detection & A4 print agendas |
+| [**ai-video-production-pipeline**](https://github.com/USERNAME/ai-video-production-pipeline) | Python · Chrome CDP · FFmpeg · AI Agents | Agent-orchestrated 1080p video production pipeline with automated QA & EBU R128 mastering |
+| [**n8n-ai-workflows**](https://github.com/USERNAME/n8n-ai-workflows) | n8n · Gemini · Veo 3.1 · ElevenLabs | 4 sanitized multimodal AI workflows (93 nodes): PDF→Slides, meeting minutes, Reels studio & voice fixer |
+| [**radai-chest-xray-classifier**](https://github.com/USERNAME/radai-chest-xray-classifier) | Django 5 · fastai · PyTorch · Bootstrap 5 | Chest X-ray abnormality classification web app with confidence scores & CNN activation heatmaps |
+| [**pptx-to-word-extractor**](https://github.com/USERNAME/pptx-to-word-extractor) | C# · WPF · .NET 9 · OpenXML | Native Windows tool extracting coded PowerPoint blocks into individual RTL Word documents |
+| [**universal-video-downloader**](https://github.com/USERNAME/universal-video-downloader) | Python · CustomTkinter · yt-dlp · FFmpeg | Bilingual EN/AR desktop media downloader supporting 1,000+ sites up to 8K & 320 kbps MP3 |
+
+### Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js%2022-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django%205-092E20?style=flat-square&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+📍 Damascus, Syria · Open to remote Full Stack & AI Automation opportunities.
