@@ -38,7 +38,6 @@ Turning operational bottlenecks into working web applications, native desktop ut
 | [**ai-video-production-pipeline**](https://github.com/Hussam3471/ai-video-production-pipeline) | Python · Chrome CDP · FFmpeg · AI Agents | Agent-orchestrated 1080p video production pipeline with automated QA & EBU R128 mastering |
 | [**n8n-ai-workflows**](https://github.com/Hussam3471/n8n-ai-workflows) | n8n · Gemini · Veo 3.1 · ElevenLabs | 4 sanitized multimodal AI workflows (93 nodes): PDF→Slides, meeting minutes, Reels studio & voice fixer |
 | [**radai-chest-xray-classifier**](https://github.com/Hussam3471/radai-chest-xray-classifier) | Django 5 · fastai · PyTorch · Bootstrap 5 | Chest X-ray abnormality classification web app with confidence scores & CNN activation heatmaps |
-| [**pptx-to-word-extractor**](https://github.com/Hussam3471/pptx-to-word-extractor) | C# · WPF · .NET 9 · OpenXML | Native Windows tool extracting coded PowerPoint blocks into individual RTL Word documents |
 | [**universal-video-downloader**](https://github.com/Hussam3471/universal-video-downloader) | Python · CustomTkinter · yt-dlp · FFmpeg | Bilingual EN/AR desktop media downloader supporting 1,000+ sites up to 8K & 320 kbps MP3 |
 
 ---
@@ -96,11 +95,6 @@ Turning operational bottlenecks into working web applications, native desktop ut
       <td align="right"><a href="https://github.com/Hussam3471/radai-chest-xray-classifier"><strong>RadAI — تصنيف صور الأشعة</strong></a></td>
       <td align="right">Django 5 · fastai · PyTorch · Bootstrap 5</td>
       <td align="right">تطبيق ويب بالتعلّم العميق لتصنيف صور الأشعة الصدرية مع نسب الثقة وخرائط حرارية وسجلات المرضى</td>
-    </tr>
-    <tr>
-      <td align="right"><a href="https://github.com/Hussam3471/pptx-to-word-extractor"><strong>استخراج PowerPoint إلى Word</strong></a></td>
-      <td align="right">C# · WPF · .NET 9 · OpenXML</td>
-      <td align="right">تطبيق Windows يطابق مربعات الترميز والنصوص في الشرائح ويولّد ملفات Word عربية منفصلة لكل كود</td>
     </tr>
     <tr>
       <td align="right"><a href="https://github.com/Hussam3471/universal-video-downloader"><strong>مُحمّل الفيديوهات الشامل</strong></a></td>
